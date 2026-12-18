@@ -16,6 +16,12 @@ Personal portfolio for Rishi Birudaraj: operations experience, projects, creator
 - `site-manifest.json` — deploy manifest for Freebuff Sites
 - `server.mjs` — local preview server on `127.0.0.1:4173`
 
+## Deploy on Netlify
+
+- Connect this GitHub repo to Netlify.
+- `netlify.toml` sets the publish directory to `public`. No build command is needed.
+- Deploy the `main` branch.
+
 ## Run locally
 
 ```bash
