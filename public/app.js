@@ -377,6 +377,26 @@ const inboxExtras = [
   { brand: "Multi Brand", products: ["Accessories & apparel", "Men's apparel and shoes", "Clothes — Target gift card deals"] }
 ];
 
+/* TikTok posts: product reviews and software collabs (Noise partner brands). */
+const tiktokPosts = [
+  { slug: "deal-seek", brand: "DealSeek", title: "Finding Amazon deals for a fraction of the price with the DealSeek app", url: "https://www.tiktok.com/@rishibirudaraj/photo/7696094448761048351" },
+  { slug: "noise-app", brand: "Noise", title: "Trying side hustles, then downloading the Noise app", url: "https://www.tiktok.com/@rishibirudaraj/photo/7696089169180855583" },
+  { slug: "old-spice-krakengard-tt", brand: "Old Spice", title: "Krakengard aluminum-free deodorant with deep ocean scent", url: "https://www.tiktok.com/@rishibirudaraj/video/7581251333903207711" },
+  { slug: "hs-2in1", brand: "Head & Shoulders", title: "2-in-1 formula for dandruff control and hydrated hair", url: "https://www.tiktok.com/@rishibirudaraj/video/7640297469603056926" },
+  { slug: "hs-shampoo", brand: "Head & Shoulders", title: "Shampoo for lighter hair and more volume", url: "https://www.tiktok.com/@rishibirudaraj/video/7633183390774168862" },
+  { slug: "decory-rescued", brand: "Decory", title: "AI rescued my living room", url: "https://www.tiktok.com/@rishibirudaraj/video/7532466363567263006" },
+  { slug: "toongether-comic-drama", brand: "Toongether", title: "Craft your comic drama", url: "https://www.tiktok.com/@rishibirudaraj/video/7534083958338850078" },
+  { slug: "blockr-scams", brand: "Blockr", title: "Identify scams instantly", url: "https://www.tiktok.com/@rishibirudaraj/video/7534082869875068191" },
+  { slug: "engine-coding", brand: "Engine", title: "Office vs. beach coding vibes", url: "https://www.tiktok.com/@rishibirudaraj/video/7534082295783755039" },
+  { slug: "pingoai-japanese", brand: "PingoAI", title: "Learn to speak Japanese quick", url: "https://www.tiktok.com/@rishibirudaraj/video/7533785917782248734" },
+  { slug: "tldl-study", brand: "TLDL", title: "From failing to thriving with study hacks", url: "https://www.tiktok.com/@rishibirudaraj/video/7533784706127547679" },
+  { slug: "recentfollow-cheating", brand: "RecentFollow", title: "Signs he is cheating online", url: "https://www.tiktok.com/@rishibirudaraj/video/7533783236967763230" },
+  { slug: "recentfollow-ex", brand: "RecentFollow", title: "He refollowed his ex", url: "https://www.tiktok.com/@rishibirudaraj/video/7532935128138468638" },
+  { slug: "engine-vibe-coding", brand: "Engine", title: "Say no to vibe coding", url: "https://www.tiktok.com/@rishibirudaraj/video/7532467874754071838" },
+  { slug: "decory-living-room", brand: "Decory", title: "AI redecorated my living room", url: "https://www.tiktok.com/@rishibirudaraj/video/7534084676122578207" },
+  { slug: "toongether-superman", brand: "Toongether", title: "Make your own Superman comic", url: "https://www.tiktok.com/@rishibirudaraj/video/7532464351492476191" }
+];
+
 (function () {
   "use strict";
 
@@ -710,8 +730,38 @@ const inboxExtras = [
       .join("");
   }
 
+  /* ---------------- Creator: TikTok posts ---------------- */
+
+  const tiktokGrid = document.getElementById("tiktokGrid");
+
+  function renderTiktok() {
+    if (!tiktokGrid) return;
+    tiktokGrid.innerHTML = tiktokPosts
+      .map(
+        (post) => `
+        <article class="tt-card">
+          <a class="tt-poster" href="${post.url}" target="_blank" rel="noopener" aria-label="Watch ${escapeHtml(post.brand)} on TikTok: ${escapeHtml(post.title)}">
+            <img src="assets/tiktok/${post.slug}.jpg" alt="${escapeHtml(post.brand)} TikTok post" width="361" height="640" loading="lazy" decoding="async">
+            <span class="reel-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5-11-6.5z"/></svg></span>
+            <span class="reel-brand">${escapeHtml(post.brand)}</span>
+          </a>
+          <div class="reel-body">
+            <div class="reel-meta"><span>TikTok post</span><span>@rishibirudaraj</span></div>
+            <h3>${escapeHtml(post.title)}</h3>
+            <div class="reel-foot">
+              <span>${escapeHtml(post.brand)}</span>
+              <a href="${post.url}" target="_blank" rel="noopener">Watch on TikTok ↗</a>
+            </div>
+          </div>
+        </article>
+      `
+      )
+      .join("");
+  }
+
   /* ---------------- Init ---------------- */
 
+  renderTiktok();
   renderInbox();
   renderBrands();
   renderReviews();

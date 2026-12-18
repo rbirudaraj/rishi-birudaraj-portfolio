@@ -2303,6 +2303,78 @@ main {
   text-decoration: underline;
 }
 
+.tiktok-block {
+  margin: 0 0 44px;
+}
+
+.tt-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 16px;
+  margin-top: 18px;
+}
+
+@media (max-width: 620px) {
+  .tt-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+}
+
+.tt-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  min-width: 0;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  background: #192527;
+  transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+}
+
+.tt-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(255, 255, 255, 0.26);
+  box-shadow: 0 22px 44px rgba(0, 0, 0, 0.28);
+}
+
+.tt-poster {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: #0b1112;
+}
+
+.tt-poster img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.55s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.tt-poster::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.68) 0%, rgba(0, 0, 0, 0.06) 46%, rgba(0, 0, 0, 0.14) 100%);
+  pointer-events: none;
+}
+
+.tt-card:hover .tt-poster img {
+  transform: scale(1.045);
+}
+
+.tt-card:hover .reel-play,
+.tt-poster:focus-visible .reel-play {
+  background: var(--orange);
+  color: #fff;
+  transform: translate(-50%, -50%) scale(1.08);
+}
+
 .carousel-progress {
   height: 2px;
   margin: 4px 0 40px;
