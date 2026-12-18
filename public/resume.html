@@ -1,0 +1,590 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Résumé — Rishi Birudaraj</title>
+  <meta name="description" content="Résumé of Rishi Birudaraj — operations leader, builder, and creator based in Dublin, California.">
+  <meta name="theme-color" content="#111a1c">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --paper: #f5f1e8;
+      --white: #fffdf8;
+      --ink: #111a1c;
+      --ink-soft: #4b5759;
+      --muted: #7a8585;
+      --line: rgba(17, 26, 28, 0.15);
+      --orange: #e85d2a;
+      --teal: #1e5b52;
+      --font-display: "Instrument Serif", Georgia, serif;
+      --font-body: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, monospace;
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      background: #e7e1d8;
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 14px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; }
+
+    h1, h2, h3, h4, p, ul { margin: 0; }
+    ul { padding: 0; list-style: none; }
+
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 12px max(20px, calc((100vw - 900px) / 2));
+      border-bottom: 1px solid var(--line);
+      background: rgba(245, 241, 232, 0.94);
+      backdrop-filter: blur(14px);
+    }
+
+    .toolbar a,
+    .toolbar button {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 9px 15px;
+      border: 1.5px solid var(--ink);
+      border-radius: 999px;
+      background: transparent;
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 0.78rem;
+      font-weight: 700;
+      line-height: 1.2;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+    }
+
+    .toolbar a:hover,
+    .toolbar button:hover {
+      background: var(--ink);
+      color: var(--paper);
+      transform: translateY(-1px);
+    }
+
+    .toolbar button {
+      border-color: var(--orange);
+      background: var(--orange);
+      color: #fff;
+    }
+
+    .toolbar button:hover {
+      border-color: #cb4a1b;
+      background: #cb4a1b;
+      color: #fff;
+    }
+
+    .sheet {
+      width: min(900px, calc(100% - 32px));
+      margin: 26px auto 48px;
+      padding: 46px 52px 42px;
+      background: var(--white);
+      border-radius: 10px;
+      box-shadow: 0 26px 64px rgba(17, 26, 28, 0.14);
+    }
+
+    .resume-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      padding-bottom: 22px;
+      border-bottom: 2px solid var(--ink);
+    }
+
+    .resume-head h1 {
+      font-family: var(--font-display);
+      font-size: 3.2rem;
+      font-weight: 400;
+      line-height: 0.95;
+      letter-spacing: -0.02em;
+    }
+
+    .resume-head .role {
+      margin-top: 8px;
+      color: var(--orange);
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .contact-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 4px 14px;
+      max-width: 380px;
+      color: var(--ink-soft);
+      font-size: 0.74rem;
+      line-height: 1.55;
+      text-align: right;
+    }
+
+    .contact-list a { text-decoration: none; border-bottom: 1px solid var(--line); }
+    .contact-list a:hover { color: var(--orange); border-color: var(--orange); }
+
+    .summary {
+      margin: 22px 0 0;
+      color: #334042;
+      font-size: 0.9rem;
+      line-height: 1.72;
+    }
+
+    .section {
+      margin-top: 26px;
+    }
+
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 11px;
+      color: var(--ink);
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .section-title::after {
+      content: "";
+      height: 1px;
+      flex: 1;
+      background: var(--line);
+    }
+
+    .job {
+      padding: 0 0 15px;
+      margin-bottom: 15px;
+      border-bottom: 1px solid var(--line);
+      break-inside: avoid;
+    }
+
+    .job:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: 0; }
+
+    .job-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 1px;
+    }
+
+    .job-head h3 {
+      font-size: 0.94rem;
+      font-weight: 800;
+      line-height: 1.35;
+      letter-spacing: -0.01em;
+    }
+
+    .job-date {
+      flex: 0 0 auto;
+      color: var(--muted);
+      font-family: var(--font-mono);
+      font-size: 0.6rem;
+      white-space: nowrap;
+    }
+
+    .job-company {
+      margin-bottom: 6px;
+      color: var(--orange);
+      font-family: var(--font-mono);
+      font-size: 0.6rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .job p {
+      color: var(--ink-soft);
+      font-size: 0.8rem;
+      line-height: 1.65;
+    }
+
+    .bullets {
+      display: grid;
+      gap: 4px;
+      margin-top: 6px;
+    }
+
+    .bullets li {
+      position: relative;
+      padding-left: 15px;
+      color: #354245;
+      font-size: 0.79rem;
+      line-height: 1.62;
+    }
+
+    .bullets li::before {
+      content: "";
+      position: absolute;
+      left: 1px;
+      top: 0.63em;
+      width: 5px;
+      height: 5px;
+      background: var(--orange);
+      transform: rotate(45deg);
+    }
+
+    .bullets strong { color: var(--ink); font-weight: 800; }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px 34px;
+    }
+
+    .edu-item { break-inside: avoid; }
+    .edu-item h3 { margin-bottom: 2px; font-size: 0.9rem; font-weight: 800; line-height: 1.35; }
+    .edu-item .school { margin-bottom: 3px; color: var(--ink-soft); font-size: 0.78rem; }
+    .edu-item .note { color: var(--muted); font-size: 0.73rem; line-height: 1.6; }
+
+    .skill-row {
+      display: grid;
+      grid-template-columns: 132px 1fr;
+      gap: 12px;
+      padding: 7px 0;
+      border-bottom: 1px solid var(--line);
+      break-inside: avoid;
+    }
+
+    .skill-row:last-child { border-bottom: 0; }
+    .skill-row strong { font-size: 0.76rem; font-weight: 800; }
+    .skill-row span { color: var(--ink-soft); font-size: 0.76rem; line-height: 1.62; }
+
+    .cert-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .cert-list span {
+      padding: 5px 9px;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      background: var(--paper);
+      color: #3d494b;
+      font-size: 0.69rem;
+      font-weight: 600;
+      line-height: 1.35;
+    }
+
+    .license-note {
+      margin-bottom: 10px;
+      padding: 10px 13px;
+      border-left: 3px solid var(--orange);
+      background: var(--paper);
+      color: #334042;
+      font-size: 0.78rem;
+      line-height: 1.6;
+    }
+
+    .award-list {
+      display: grid;
+      gap: 6px;
+    }
+
+    .award-list li {
+      position: relative;
+      padding-left: 15px;
+      color: #354245;
+      font-size: 0.79rem;
+      line-height: 1.6;
+    }
+
+    .award-list li::before {
+      content: "";
+      position: absolute;
+      left: 1px;
+      top: 0.62em;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--teal);
+    }
+
+    .award-list strong { color: var(--ink); font-weight: 800; }
+
+    .vol-list { display: grid; gap: 10px; }
+    .vol-list p { color: var(--ink-soft); font-size: 0.78rem; line-height: 1.65; }
+    .vol-list strong { color: var(--ink); }
+
+    .resume-foot {
+      display: flex;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 28px;
+      padding-top: 14px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-family: var(--font-mono);
+      font-size: 0.56rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .resume-foot a { color: var(--ink); text-decoration: none; }
+
+    @media (max-width: 720px) {
+      .sheet { padding: 30px 24px; margin-top: 16px; }
+      .resume-head { flex-direction: column; align-items: flex-start; }
+      .contact-list { justify-content: flex-start; text-align: left; }
+      .two-col { grid-template-columns: 1fr; gap: 16px; }
+      .job-head { flex-direction: column; gap: 2px; }
+      .skill-row { grid-template-columns: 1fr; gap: 2px; }
+    }
+
+    @media print {
+      @page { margin: 0.5in 0.55in; size: letter; }
+
+      body { background: #fff; font-size: 11.5px; line-height: 1.5; }
+      .toolbar { display: none !important; }
+      .sheet {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        border-radius: 0;
+        background: #fff;
+        box-shadow: none;
+      }
+      .resume-head h1 { font-size: 2.65rem; }
+      .summary { margin-top: 14px; font-size: 0.85rem; line-height: 1.6; }
+      .section { margin-top: 16px; }
+      .job { padding-bottom: 10px; margin-bottom: 10px; }
+      .job-head h3 { font-size: 0.9rem; }
+      .bullets { gap: 2px; }
+      .bullets li, .award-list li, .vol-list p, .job p { font-size: 0.76rem; line-height: 1.5; }
+      .cert-list { gap: 4px; }
+      .cert-list span { padding: 4px 7px; font-size: 0.65rem; }
+      .resume-foot { margin-top: 16px; }
+      a { text-decoration: none; color: inherit; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="index.html">← Back to portfolio</a>
+    <button type="button" onclick="window.print()">Print / save as PDF</button>
+  </div>
+
+  <main class="sheet">
+    <header class="resume-head">
+      <div>
+        <h1>Rishi Birudaraj</h1>
+        <p class="role">Operations &amp; Supply Chain Leader · Builder · Creator</p>
+      </div>
+      <div class="contact-list">
+        <span>Dublin, California</span>
+        <a href="mailto:rishibirudaraj@gmail.com">rishibirudaraj@gmail.com</a>
+        <a href="https://www.linkedin.com/in/rishibirudaraj" target="_blank" rel="noopener">linkedin.com/in/rishibirudaraj</a>
+        <a href="https://www.instagram.com/rbirudaraj/" target="_blank" rel="noopener">instagram.com/rbirudaraj</a>
+        <a href="https://www.tiktok.com/@rishibirudaraj" target="_blank" rel="noopener">tiktok.com/@rishibirudaraj</a>
+        <a href="https://github.com/rbirudaraj" target="_blank" rel="noopener">github.com/rbirudaraj</a>
+      </div>
+    </header>
+
+    <p class="summary">Results-driven Operations &amp; Supply Chain Leader and SJSU MBA Honors graduate experienced in optimizing distribution logistics, predictive inventory modeling, and operational analytics. Skilled in scaling with Lean Six Sigma and custom prompt-engineered Generative and Agentic AI integrated with cloud data warehouses, data lakes, and live APIs.</p>
+
+    <section class="section">
+      <h2 class="section-title">Work Experience</h2>
+
+      <article class="job">
+        <div class="job-head">
+          <h3>L5 Area Manager — International Cross-Dock (rIXD), End of Line / Outbound Dock</h3>
+          <span class="job-date">Feb 2026 — Present</span>
+        </div>
+        <p class="job-company">Amazon SMF3 · Stockton, California</p>
+        <ul class="bullets">
+          <li>Directed end-to-end outbound operations across automated robotics, manual sorting lines, and the shipping dock, driving the shift to rank <strong>#1 building-wide</strong> by increasing robotic rates by <strong>30.6%</strong>, manual sorting by <strong>51.4%</strong>, and pallet-loading efficiency by <strong>42.5%</strong> month over month.</li>
+          <li>Optimized labor allocation and shift balancing to reduce operational hours by <strong>25.6%</strong> and increase total throughput by <strong>9.0%</strong>, using custom predictive inventory models to forecast supply consumption within <strong>6.4%</strong> and prevent floor shortages.</li>
+          <li>Prompt-engineered custom Generative/Agentic AI automation tools, GraphQL APIs, and Python scripts to optimize robotic volume allocation and administrative operations, reclaiming <strong>60–90 minutes</strong> of daily managerial decision time.</li>
+          <li>Awarded <strong>1st Place</strong> in the network-wide rIXD AI Development Challenge for “Most Technical Depth” after creating real-time flow optimization and automated recognition tools integrated with Amazon S3 and Redshift.</li>
+          <li>Spearheaded cross-functional continuous improvement and Lean facility projects, including a dock floor re-layout that increased staging capacity by <strong>40%</strong>, a visual signaling system proposal to halve station idle time, and closed-loop buffer tracking to uphold network dwell standards.</li>
+          <li>Led leadership onboarding and talent development across shifts: trained two visiting manager cohorts, coached two process assistants, advanced three associates toward promotions, and championed site-wide employee recognition.</li>
+          <li>Maintained a zero-injury, zero-loss operational record while serving as lead ambassador and POC for site employee engagement projects and wellness initiatives as an Amazon Safety Champion.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="job-head">
+          <h3>Licensed Insurance Agent</h3>
+          <span class="job-date">May 2026 — Present</span>
+        </div>
+        <p class="job-company">World Financial Group (WFG) · Dublin, California</p>
+        <p>Licensed insurance agent helping individuals and families understand protection and financial strategies.</p>
+      </article>
+
+      <article class="job">
+        <div class="job-head">
+          <h3>Executive Assistant to the Chief Executive Officer</h3>
+          <span class="job-date">Jan 2025 — Dec 2025</span>
+        </div>
+        <p class="job-company">LUBU Technologies · Los Angeles, California</p>
+        <ul class="bullets">
+          <li>Co-led investor strategy with the CEO, crafting a longevity-focused pitch deck and supporting capital raise initiatives targeting top-tier venture capital firms and angel investors.</li>
+          <li>Researched and automated investor outreach workflows, identifying high-fit sports tech and healthspan-focused backers.</li>
+          <li>Streamlined brand messaging and managed digital content to reflect the company's core mission in preventive care and biomechanics innovation.</li>
+          <li>Provided strategic operations support, ensuring seamless follow-through on key strategic initiatives, content launches, and cross-functional coordination.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="job-head">
+          <h3>Marketing Research Consultant (Internship)</h3>
+          <span class="job-date">Jan 2023 — Jan 2024</span>
+        </div>
+        <p class="job-company">RADIVISION · San Jose, California</p>
+        <ul class="bullets">
+          <li>Conducted extensive market research across <strong>100+ multidisciplinary university students</strong> interested in entrepreneurship.</li>
+          <li>Implemented focus group interviews, Qualtrics surveys, and classroom outreach sessions and established a tailored Discord community.</li>
+          <li>Created California university databases and hosted pilot trial groups to support the execution of the University Market Development Plan.</li>
+          <li>Synthesized cross-channel qualitative and quantitative findings to enhance user experience, peer engagement, and platform visibility.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="job-head">
+          <h3>International Student Experience Analytical Benchmarking Consultant (Internship)</h3>
+          <span class="job-date">Aug 2022 — Dec 2022</span>
+        </div>
+        <p class="job-company">San Jose State University (ISSS) · San Jose, California</p>
+        <ul class="bullets">
+          <li>Surveyed over <strong>150 international students</strong> to identify operational gaps across immigration advising, academic events, and counseling services.</li>
+          <li>Analyzed service utilization and student sentiment using IBM SPSS and Qualtrics survey methodologies.</li>
+          <li>Benchmarked <strong>16 California universities</strong> on department organizational structures, management ratios, and data systems.</li>
+          <li>Delivered strategic recommendations adopted by ISSS leadership to optimize academic advising models, event scheduling, mandatory orientation, and cultural immersion programs.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Education</h2>
+      <div class="two-col">
+        <article class="edu-item">
+          <h3>Master of Business Administration (MBA)</h3>
+          <p class="school">San Jose State University, Lucas Graduate School of Business · San Jose, CA</p>
+          <p class="note">GPA: 3.7 · August 2024 — May 2025<br>Honors &amp; Activities: SJSU Honors Program Graduate; Graduate Business Students Association; IDEAS Club; SJSU² Mentoring; SJSU Contribution to Innovation &amp; Entrepreneurship Award.<br>Relevant Coursework: Operations &amp; Supply Chain Management, Quantitative Business Analytics, Product Development, Financial Management, Strategic Thinking, Silicon Valley Experience.</p>
+        </article>
+        <article class="edu-item">
+          <h3>B.S. Business Administration, Entrepreneurship</h3>
+          <p class="school">San Jose State University · San Jose, CA</p>
+          <p class="note">Cum Laude · GPA: 3.6 · August 2020 — December 2023<br>Relevant Coursework: Quantitative Business Analytics, Strategic Management, Global Entrepreneurship, Business Plan &amp; Marketing for New Ventures, Financial &amp; Managerial Accounting, Business Honors Practicum.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Licenses &amp; Certifications</h2>
+      <p class="license-note"><strong>Licensed Insurance Agent</strong> — World Financial Group (WFG) · Active since May 2026.</p>
+      <div class="cert-list">
+        <span>Google AI Professional</span>
+        <span>HubSpot Sales Hub</span>
+        <span>Salesforce Max Labs</span>
+        <span>AMD ROCm</span>
+        <span>Demandbase AI in ABM</span>
+        <span>Databricks Gen AI Agent</span>
+        <span>Relay Banking Partner</span>
+        <span>Hugging Face LLM Agents</span>
+        <span>Higgsfield AI Creation</span>
+        <span>Atlassian Cloud</span>
+        <span>Claude Amazon Bedrock</span>
+        <span>M365 Gen AI Professional</span>
+        <span>OpenAI Apply AI at Work</span>
+        <span>IBM AI WatsonX</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skill-row">
+        <strong>Operations &amp; Continuous Improvement</strong>
+        <span>Warehouse &amp; Fulfillment Management, Line Balancing, Throughput Optimization, Lean Standard Work, 5S, Facility Layout Design, Process Engineering, Root-Cause Problem Solving</span>
+      </div>
+      <div class="skill-row">
+        <strong>Data, Software &amp; Automation</strong>
+        <span>Python/Pandas, SQL, API Integration &amp; Webhooks, Workflow Scripting/Process Automation, Quantitative Analytics, IBM SPSS, Qualtrics, CRM Systems (Salesforce, HubSpot), AI/ML Models</span>
+      </div>
+      <div class="skill-row">
+        <strong>Languages</strong>
+        <span>English, Hindi, Spanish, Telugu, Sanskrit</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Projects &amp; Selected Work</h2>
+      <div class="two-col">
+        <article class="edu-item">
+          <h3>Vowbound — Strategy game</h3>
+          <p class="note">A quick multiplayer strategy game inspired by Indian weapons and Warli art. Players cast cowrie shells (Pachikalu), build an arsenal, and adapt to changing arenas. Supports online play and solo matches against a computer. Live at <a href="https://vowbound.netlify.app" target="_blank" rel="noopener">vowbound.netlify.app</a>.</p>
+        </article>
+        <article class="edu-item">
+          <h3>DocuSlate — Open-source document signing</h3>
+          <p class="note">Built so founders and small teams can send agreements without per-document fees. DocuSlate offers ten ready templates, a step-by-step custom document builder, sequential signing links, draw-or-type signatures, a timestamped audit trail, signed PDFs with a certificate of completion, private accounts, and AI template review. Free, open source, and self-hostable. Built with React, TypeScript, Vite, Netlify Functions, and Netlify Blobs. Live at <a href="https://docuslate.netlify.app" target="_blank" rel="noopener">docuslate.netlify.app</a>.</p>
+        </article>
+        <article class="edu-item">
+          <h3>Plastic Purge — Sustainable plastic recycling</h3>
+          <p class="note">Utilizing bio-chemical applications to turn non-reusable plastic into oxygen and chemically recycle it. 2nd place, Silicon Valley Business Plan Competition 2024 ($5,000); 3rd place, Silicon Valley Innovation Challenge 2023; Top 14 finalist, Poets&amp;Quants Big IdeaBounce 2024.</p>
+        </article>
+        <article class="edu-item">
+          <h3>Knowsy Board Game — Product testing &amp; iteration</h3>
+          <p class="note">Worked with a colleague to revamp and prepare Knowsy, a social guessing game, for a fresh re-release through playtesting, gameplay iteration, and feedback analysis. <a href="https://knowsy.game/" target="_blank" rel="noopener">knowsy.game</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Awards &amp; Accelerators</h2>
+      <ul class="award-list">
+        <li><strong>Amazon rIXD AI Development Challenge:</strong> 1st Place Champion of the Month for “Most Technical Depth” (2026).</li>
+        <li><strong>Silicon Valley Business Plan Competition:</strong> 2nd Place for Plastic Purge, $5,000 prize (2024).</li>
+        <li><strong>Silicon Valley Innovation Challenge:</strong> 3rd Place Best Overall Innovation for Plastic Purge (2023).</li>
+        <li><strong>Washington University in St. Louis Olin's Big IdeaBounce by Poets &amp; Quants:</strong> Top 14 Finalist (2024).</li>
+        <li><strong>Cohort Member:</strong> UC Berkeley NSF I-Corps (2024) · CleanLeap Climate Action Cohort (2025).</li>
+        <li><strong>Incubation:</strong> SpartUp Accelerator Proof of Concept Program (2024) · Zinnstarter Accelerator (2024).</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Volunteering</h2>
+      <div class="vol-list">
+        <p><strong>Amazon GiveHub Bear Creek High:</strong> Partnered with Bear Creek High School and my site to lead logistics, food distribution workflows, and volunteer operations for quarterly community engagement events. Managed cross-functional volunteer teams to streamline event execution and enhance attendee experience.</p>
+        <p><strong>Family Giving Tree:</strong> As part of Team TART (Tenacious Advocates for Resilient Transformation) in SJSU's Fundamentals of Management cohort, partnered with Family Giving Tree to execute a low-cost, grassroots tabling fundraiser for Bay Area families in need. We exceeded our donation goals and helped fulfill holiday wishes for children facing poverty-related challenges.</p>
+      </div>
+    </section>
+
+    <footer class="resume-foot">
+      <span>Rishi Birudaraj · Dublin, CA</span>
+      <span><a href="index.html">Portfolio</a> · <a href="https://www.linkedin.com/in/rishibirudaraj" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.instagram.com/rbirudaraj/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.tiktok.com/@rishibirudaraj" target="_blank" rel="noopener">TikTok</a> · <a href="https://github.com/rbirudaraj" target="_blank" rel="noopener">GitHub</a></span>
+    </footer>
+  </main>
+</body>
+</html>
