@@ -2628,6 +2628,21 @@ main {
   line-height: 1.45;
 }
 
+.cert-link {
+  display: inline-block;
+  margin-top: 6px;
+  color: #b23c14;
+  font-family: var(--font-mono);
+  font-size: 0.56rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-decoration: none;
+}
+
+.cert-link:hover {
+  text-decoration: underline;
+}
+
 .awards-block,
 .volunteer-block {
   margin-top: 68px;
