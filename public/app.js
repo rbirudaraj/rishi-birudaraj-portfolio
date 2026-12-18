@@ -97,6 +97,16 @@ const reviews = [
     code: "Dfg3iXJzKXw"
   },
   {
+    slug: "old-spice-windborn",
+    brand: "old-spice",
+    brandName: "Old Spice",
+    title: "Windborn Collection Coastal Vanilla deodorant",
+    category: "Grooming",
+    network: "Influenster",
+    date: "Oct 23, 2026",
+    code: "De2aSiOyEGI"
+  },
+  {
     slug: "goodfellow",
     brand: "target",
     brandName: "Target · Goodfellow & Co",
@@ -165,6 +175,26 @@ const reviews = [
     network: "Stack Influence",
     date: "Sep 19, 2026",
     code: "Dde5ExKSfWG"
+  },
+  {
+    slug: "old-spice-nfl-2in1",
+    brand: "old-spice",
+    brandName: "Old Spice",
+    title: "Old Spice x NFL 2-in-1 shampoo & conditioner",
+    category: "Grooming",
+    network: "Influenster",
+    date: "Sep 14, 2026",
+    code: "DdSVN8ZTLAO"
+  },
+  {
+    slug: "old-spice-nfl-gel",
+    brand: "old-spice",
+    brandName: "Old Spice",
+    title: "Old Spice x NFL MVP styling gel",
+    category: "Grooming",
+    network: "Influenster",
+    date: "Sep 14, 2026",
+    code: "DdSUYsOzOSp"
   },
   {
     slug: "head-shoulders",
@@ -275,6 +305,46 @@ const reviews = [
     network: "Influenster",
     date: "Jan 31, 2026",
     code: "DULeNgak7P_"
+  },
+  {
+    slug: "old-spice-bearglove",
+    brand: "old-spice",
+    brandName: "Old Spice",
+    title: "Bearglove Crisp Orchard face + body wash",
+    category: "Grooming",
+    network: "Influenster",
+    date: "Dec 12, 2025",
+    code: "DSJmseWkV5R"
+  },
+  {
+    slug: "old-spice-krakengard",
+    brand: "old-spice",
+    brandName: "Old Spice",
+    title: "Krakengard body wash",
+    category: "Grooming",
+    network: "Influenster",
+    date: "Dec 11, 2025",
+    code: "DSGqKxJD0nB"
+  },
+  {
+    slug: "old-spice-swagger-spray",
+    brand: "old-spice",
+    brandName: "Old Spice",
+    title: "Swagger body spray",
+    category: "Grooming",
+    network: "Influenster",
+    date: "Oct 22, 2025",
+    code: "DQGl38xDsbZ"
+  },
+  {
+    slug: "old-spice-nfl-deodorant",
+    brand: "old-spice",
+    brandName: "Old Spice",
+    title: "NFL Collection Clutch Play C.J. deodorant",
+    category: "Grooming",
+    network: "Influenster",
+    date: "Oct 1, 2025",
+    code: "DPR5PwmE92Z"
   }
 ];
 
@@ -300,7 +370,7 @@ const campaignBrands = [
 /* Extra products from Gmail for brands that already have reel cards. */
 const inboxExtras = [
   { brand: "Native", products: ["WellCrafted deodorant sticks", "Sandalwood & Shea Butter shampoo & conditioner", "Surf Club deodorant stick", "Whole Body shave cream", "Santal & Leather hair care", "Scalp Detox & Refresh hair care"] },
-  { brand: "Old Spice", products: ["NFL Collection 2-in-1 shampoo & conditioner", "NFL Collection hair styling products", "Hair styling products for men"] },
+  { brand: "Old Spice", products: ["Hair styling products for men"] },
   { brand: "Head & Shoulders", products: ["2-in-1 Advanced Scalp Care", "Clinical Strength Dry Scalp Rescue shampoo"] },
   { brand: "Fix Your Lid", products: ["Coconut Chaos body wash for men"] },
   { brand: "Protege", products: ["Xtreme"] },
